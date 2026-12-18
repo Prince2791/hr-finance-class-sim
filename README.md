@@ -1,7 +1,7 @@
 # HR Finance Lab
 
 Classroom app for **Budgeting and Financial Planning for HR: Understanding Financial Statements and Metrics**
-(IIM Visakhapatnam CHRO programme, Sunday 20 December 2026).
+(IIM Visakhapatnam).
 
 It is a static site (GitHub Pages) that saves every response into a Google Sheet through a small Google Apps Script.
 
