@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR Finance Lab · Budgeting and Financial Planning for HR</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar"><span class="brand">HR Finance Lab</span></header>
+<main class="wrap narrow stack">
+  <h1>Budgeting and Financial Planning for HR</h1>
+  <p class="muted">Understanding Financial Statements and Metrics · Sunday 20 December 2026</p>
+  <a class="card part" href="participant.html"><strong>I am a participant</strong><span class="muted">Individual quiz and exercises (Parts 1, 2 and 3)</span></a>
+  <a class="card part" href="team.html"><strong>Team simulation: Kaveri Foods</strong><span class="muted">One device per table. Run HR for three years.</span></a>
+  <a class="card part" href="instructor.html"><strong>Instructor</strong><span class="muted">Live results and leaderboard</span></a>
+  <p id="mode" class="small muted"></p>
+</main>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script>
+  document.getElementById('mode').textContent = window.App.API ? 'Connected: responses are saved.' : 'Demo mode: no server configured, nothing is saved.';
+</script>
+</body>
+</html>
